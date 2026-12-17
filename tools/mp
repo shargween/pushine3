@@ -1,0 +1,3 @@
+#!/bin/sh
+# ssh into the Maschine+ developer image (host key changes on reflash)
+exec ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o LogLevel=ERROR root@maschine-plus.local "$@"
