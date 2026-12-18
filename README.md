@@ -4,6 +4,11 @@ pushine3 makes a Maschine+ act as an Ableton Push 3. The Maschine+ runs the deve
 computer through its USB-B port. Live 12 detects it as a Push 3 and shows the Push screen on the Maschine+
 displays. The knobs, buttons, pads and touch strip work as Push controls.
 
+[![The Maschine+ and Push 3 controls side by side](docs/maschine-push3-mapping.jpg)](docs/maschine-push3-mapping.pdf)
+
+The [mapping PDF](docs/maschine-push3-mapping.pdf) shows which Maschine+ controls match which Push 3 controls.
+[`docs/MAPPING.md`](docs/MAPPING.md) lists what each Maschine+ control does.
+
 ## Install
 
 1. Start the Maschine+ from the USB drive with the developer image.
@@ -78,4 +83,5 @@ stopped. Then use `systemctl start pushine3` to start the service again.
 - [`gadget/push3-gadget.sh`](gadget/push3-gadget.sh): USB gadget and display setup, and restore
 - [`docs/MAPPING.md`](docs/MAPPING.md): what each Maschine+ control does
 - [`docs/maschine-push3-mapping.pdf`](docs/maschine-push3-mapping.pdf): the mapping on photos of both devices
+- [`docs/maschine-push3-mapping.jpg`](docs/maschine-push3-mapping.jpg): page 1 of the PDF, for this README
 - [`docs/PROTOCOL.md`](docs/PROTOCOL.md): what Live expects from a Push 3
